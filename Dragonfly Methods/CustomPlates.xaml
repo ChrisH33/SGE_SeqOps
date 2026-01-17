@@ -1,0 +1,7 @@
+﻿<PlateTypesData xmlns="http://ttplabtech.com/XAMLPlateInfos">
+  <PlateType FormatID="384" Height="10.5" Name="Epp Twin Tec 384" XOffset="12.13" YOffset="8.99" />
+  <PlateType Height="25" Name="Abgene 1.2mL #1127" XOffset="14.38" YOffset="11.24" />
+  <PlateType FormatID="384" Height="10.5" Name="Epp Twin Tec 384 offset" XOffset="13.13" YOffset="8.99" />
+  <PlateType FormatID="384" Height="14" Name="4titude 384 in adapter + offset X&amp;Y" XOffset="13.06" YOffset="7.99" />
+  <PlateType Height="14.22" Name="Artel 96" XOffset="14.35" YOffset="11.25" />
+</PlateTypesData>

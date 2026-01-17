@@ -1,0 +1,27 @@
+﻿<RunSetupData PlateName="Abgene 1.2mL #1127" xmlns="http://ttplabtech.com/XAMLRunSetupData">
+  <RunSetupData.AFRsConfiguration>
+    <AFRsConfiguration />
+  </RunSetupData.AFRsConfiguration>
+  <Layer DispensePattern="Snaking" LayerIndex="0" LayerName="Variable wells csv" LayerVolume="320" UseCSVDataAsVolumes="False">
+    <Layer.Liquids>
+      <Liquid LiquidName="A" NumOfSplits="3">
+        <HeadAssignment HeadIndex="3" SplitIndex="1" />
+        <HeadAssignment HeadIndex="5" SplitIndex="2" />
+        <HeadAssignment HeadIndex="7" SplitIndex="3" />
+      </Liquid>
+    </Layer.Liquids>
+    <PlateMap xml:space="preserve">
+
+A
+ 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000
+ 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000
+ 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 0.000000
+ 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 0.000000
+ 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 0.000000
+ 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 0.000000
+ 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 0.000000
+ 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 0.000000
+
+</PlateMap>
+  </Layer>
+</RunSetupData>
